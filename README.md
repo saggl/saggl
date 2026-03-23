@@ -5,4 +5,4 @@
 [![Stackoverflow](https://img.shields.io/badge/Stackoverflow-%40sagstetterc-239a3b.svg)](https://stackoverflow.com/users/10333632/sagstetterc)
 
 
-I am [@saggl](https://github.com/saggl), Software Engineering Tech Lead [@bsh-group](https://www.bsh-group.com) and love to improve quality of life at home 🏡.
+I am [@saggl](https://github.com/saggl), Software Engineer [@bsh-group](https://www.bsh-group.com) and love to improve quality of life at home 🏡.
