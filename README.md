@@ -12,3 +12,7 @@ I fixed the test generator, then deliberately used the wrong source register in 
 - [Zephyr](https://github.com/zephyrproject-rtos/zephyr/pull/127519) — Fixed an ADC driver that overwrote earlier readings when retrying a sample.
 - [LLVM / Clang](https://github.com/llvm/llvm-project/pull/249403) — Corrected how C++ `noexcept` handles two RISC-V load and store builtins.
 - [RISC-V ISA manual](https://github.com/riscv/riscv-isa-manual/pull/3564) — Clarified how `JALR` forms a jump target with `LUI` or `AUIPC`.
+
+## Support
+
+If my open-source work is useful to you, [sponsor me on GitHub](https://github.com/sponsors/saggl). Your support funds more upstream fixes, tests and formal verification research.
